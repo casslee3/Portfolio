@@ -34,6 +34,10 @@
   --photo-frame: light-dark(#a3c26b, #3a3a3c);
   --photo-glow: light-dark(rgb(163 194 107 / 0.8), rgb(0 0 0 / 0));
   --photo-glow-strong: light-dark(rgb(163 194 107 / 0.95), rgb(0 0 0 / 0));
+  /* Mixing bowl fill: a lighter matcha in dark mode (words stay 5:1+ on it). */
+  --bowl-fill: light-dark(#e8f0da, #40522c);
+  /* Die-cut sticker outline: white on light pages, dark on dark pages. */
+  --sticker-edge: light-dark(#ffffff, #1c1c1e);
   /* Hairline top highlight on dark cards (Apple-style elevated surfaces). */
   --edge-highlight: light-dark(rgb(255 255 255 / 0), rgb(255 255 255 / 0.08));
   --wave-tile: 1440px;
@@ -239,7 +243,7 @@
   }
 
   .mix-bowl-body {
-    fill: var(--accent-soft);
+    fill: var(--bowl-fill);
   }
 
   .mix-shadow {
@@ -401,7 +405,8 @@
 
   .polaroid-sticker {
     @apply absolute -top-8 -right-8 size-20 rotate-12;
-    filter: drop-shadow(0 0 1.5px #fff) drop-shadow(0 0 1.5px #fff) drop-shadow(0 3px 4px rgb(0 0 0 / 0.25));
+    filter: drop-shadow(0 0 1.5px var(--sticker-edge)) drop-shadow(0 0 1.5px var(--sticker-edge))
+      drop-shadow(0 3px 4px rgb(0 0 0 / 0.25));
   }
 
   /* Hero photo frame: a glowing matcha border in light mode that brightens on
