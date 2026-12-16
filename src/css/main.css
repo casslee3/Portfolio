@@ -480,9 +480,9 @@
     }
   }
 
-  /* Project card imagery panel (gradient backdrop behind the screenshot). */
+  /* Project card imagery panel: a soft matcha-to-cream wash from the theme tokens. */
   .case-visual {
-    @apply grid aspect-[4/3] place-items-center overflow-hidden rounded-2xl bg-linear-to-br p-8;
+    @apply grid aspect-[4/3] place-items-center overflow-hidden rounded-2xl border border-line bg-linear-to-br from-accent-soft via-surface-muted to-glow-2 p-8;
   }
 
   /* Case study pages: long-form reading styles. */
