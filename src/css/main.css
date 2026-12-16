@@ -28,12 +28,12 @@
   --accent: light-dark(#4d6b26, #b4d38a);
   --accent-soft: light-dark(#e8f0da, #1f2a15);
   --on-accent: light-dark(#ffffff, #16200b);
-  --glow-1: light-dark(#dcebc4, #1e2e14);
-  --glow-2: light-dark(#f4eedb, #161618);
-  /* Hero photo frame: neon matcha in light mode; in dark mode a crisp white edge with a soft matcha glow. */
-  --photo-frame: light-dark(#a3c26b, #ffffff);
-  --photo-glow: light-dark(rgb(163 194 107 / 0.8), rgb(180 211 138 / 0.4));
-  --photo-glow-strong: light-dark(rgb(163 194 107 / 0.95), rgb(180 211 138 / 0.6));
+  --glow-1: light-dark(#dcebc4, #000000);
+  --glow-2: light-dark(#f4eedb, #000000);
+  /* Hero photo frame: neon matcha glow in light mode; a plain edge with no glow in dark mode. */
+  --photo-frame: light-dark(#a3c26b, #3a3a3c);
+  --photo-glow: light-dark(rgb(163 194 107 / 0.8), rgb(0 0 0 / 0));
+  --photo-glow-strong: light-dark(rgb(163 194 107 / 0.95), rgb(0 0 0 / 0));
   /* Hairline top highlight on dark cards (Apple-style elevated surfaces). */
   --edge-highlight: light-dark(rgb(255 255 255 / 0), rgb(255 255 255 / 0.08));
   --wave-tile: 1440px;
@@ -404,8 +404,8 @@
     filter: drop-shadow(0 0 1.5px #fff) drop-shadow(0 0 1.5px #fff) drop-shadow(0 3px 4px rgb(0 0 0 / 0.25));
   }
 
-  /* Hero photo frame: a glowing border (neon matcha in light mode, white in dark
-     mode, via the --photo-* tokens) that brightens on hover. */
+  /* Hero photo frame: a glowing matcha border in light mode that brightens on
+     hover; dark mode keeps a plain edge (via the --photo-* tokens). */
   .photo-glow {
     border: 4px solid var(--photo-frame);
     box-shadow:
