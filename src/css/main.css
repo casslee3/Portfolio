@@ -6,6 +6,7 @@
 /*
  * Design tokens
  * -------------
+ * Dark mode is a dusky sunset: warm plum surfaces, coral/amber glows, matcha accent.
  * Colours are defined once as CSS variables and exposed to Tailwind as
  * semantic utilities (bg-surface, text-fg-muted, border-line, ...).
  * Components never reference raw palette colours, so light/dark mode is
@@ -17,21 +18,21 @@
  */
 :root {
   color-scheme: light dark;
-  --canvas: light-dark(#fafbf6, #0c0e0a);
-  --surface: light-dark(#ffffff, #151912);
-  --surface-muted: light-dark(#f2f4ea, #1e231a);
-  --fg: light-dark(#14170f, #f1f3ec);
-  --fg-muted: light-dark(#575e4c, #a9b09c);
-  --line: light-dark(#dce1cf, #2d3326);
-  --accent: light-dark(#4d6b26, #b4d38a);
-  --accent-soft: light-dark(#e8f0da, #1f2b14);
+  --canvas: light-dark(#fafbf6, #1a1418);
+  --surface: light-dark(#ffffff, #241b20);
+  --surface-muted: light-dark(#f2f4ea, #2f2329);
+  --fg: light-dark(#14170f, #f7eee8);
+  --fg-muted: light-dark(#575e4c, #c9b6ad);
+  --line: light-dark(#dce1cf, #45343a);
+  --accent: light-dark(#4d6b26, #b8d68c);
+  --accent-soft: light-dark(#e8f0da, #27301c);
   --on-accent: light-dark(#ffffff, #16200b);
-  --glow-1: light-dark(#dcebc4, #1d2e14);
-  --glow-2: light-dark(#f4eedb, #23211a);
-  /* Hero photo frame: neon matcha in light mode, white in dark mode. */
-  --photo-frame: light-dark(#a3c26b, #ffffff);
-  --photo-glow: light-dark(rgb(163 194 107 / 0.8), rgb(255 255 255 / 0.85));
-  --photo-glow-strong: light-dark(rgb(163 194 107 / 0.95), rgb(255 255 255 / 0.95));
+  --glow-1: light-dark(#dcebc4, #5a2a35);
+  --glow-2: light-dark(#f4eedb, #553522);
+  /* Hero photo frame: neon matcha in light mode, sunset peach in dark mode. */
+  --photo-frame: light-dark(#a3c26b, #ffd4b0);
+  --photo-glow: light-dark(rgb(163 194 107 / 0.8), rgb(255 196 150 / 0.8));
+  --photo-glow-strong: light-dark(rgb(163 194 107 / 0.95), rgb(255 196 150 / 0.95));
   --wave-tile: 1440px;
 }
 
