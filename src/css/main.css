@@ -1,5 +1,6 @@
 @import "@fontsource-variable/inter";
 @import "@fontsource-variable/playfair-display";
+@import "@fontsource/charis-sil/400.css";
 @import "tailwindcss";
 
 /*
@@ -45,6 +46,7 @@
 @theme inline {
   --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Playfair Display Variable", ui-serif, Georgia, "Times New Roman", serif;
+  --font-heading: "Charis SIL", ui-serif, Georgia, "Times New Roman", serif;
   --color-canvas: var(--canvas);
   --color-surface: var(--surface);
   --color-surface-muted: var(--surface-muted);
