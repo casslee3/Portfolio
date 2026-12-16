@@ -108,7 +108,7 @@
   }
 
   /* Slow, continuous spin for the flower icon. Off under reduced motion and
-     paused (with the flower rain) by the hero's pause button. */
+     paused by the hero's pause button. */
   @media (prefers-reduced-motion: no-preference) {
     .flower-spin {
       animation: flower-spin 12s linear infinite;
@@ -118,34 +118,6 @@
   @keyframes flower-spin {
     to {
       transform: rotate(1turn);
-    }
-  }
-
-  /* Background layer of outlined flowers falling down the viewport. Faint and
-     behind all content so text contrast is unaffected. */
-  .flower-rain {
-    @apply pointer-events-none fixed inset-0 -z-10 overflow-hidden text-accent opacity-25;
-  }
-
-  .flower-rain-item {
-    position: absolute;
-    top: 0;
-    width: var(--size);
-    height: var(--size);
-    animation: flower-fall linear infinite;
-
-    & svg {
-      @apply size-full;
-    }
-  }
-
-  @keyframes flower-fall {
-    from {
-      transform: translate3d(0, -10vh, 0) rotate(0);
-    }
-
-    to {
-      transform: translate3d(var(--drift), 110vh, 0) rotate(var(--turn));
     }
   }
 
@@ -365,7 +337,7 @@
     animation-direction: reverse;
   }
 
-  .flowers-paused :is(.flower-spin, .flower-rain-item) {
+  .flowers-paused .flower-spin {
     animation-play-state: paused;
   }
 
