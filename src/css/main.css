@@ -1,7 +1,7 @@
 @import "@fontsource-variable/inter";
 @import "@fontsource-variable/playfair-display";
 @import "@fontsource/charis-sil/400.css";
-@import "@fontsource-variable/dancing-script";
+@import "@fontsource/great-vibes";
 @import "tailwindcss";
 
 /*
@@ -55,7 +55,7 @@
 @theme inline {
   --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Playfair Display Variable", ui-serif, Georgia, "Times New Roman", serif;
-  --font-script: "Dancing Script Variable", cursive;
+  --font-script: "Great Vibes", cursive;
   --font-heading: "Charis SIL", ui-serif, Georgia, "Times New Roman", serif;
   --color-canvas: var(--canvas);
   --color-surface: var(--surface);
