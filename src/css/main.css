@@ -6,8 +6,8 @@
 /*
  * Design tokens
  * -------------
- * Dark mode follows Apple's neutral system grays (black canvas, #1c1c1e and
- * #2c2c2e elevated surfaces) with the matcha accent.
+ * Dark mode is Apple-style: a true black canvas with elevated boxes tinted
+ * dark matcha green, and the matcha accent.
  * Colours are defined once as CSS variables and exposed to Tailwind as
  * semantic utilities (bg-surface, text-fg-muted, border-line, ...).
  * Components never reference raw palette colours, so light/dark mode is
@@ -20,13 +20,13 @@
 :root {
   color-scheme: light dark;
   --canvas: light-dark(#fafbf6, #000000);
-  --surface: light-dark(#ffffff, #1c1c1e);
-  --surface-muted: light-dark(#f2f4ea, #2c2c2e);
+  --surface: light-dark(#ffffff, #141c0e);
+  --surface-muted: light-dark(#f2f4ea, #1d2815);
   --fg: light-dark(#14170f, #f5f5f7);
   --fg-muted: light-dark(#575e4c, #a1a1a6);
-  --line: light-dark(#dce1cf, #38383a);
+  --line: light-dark(#dce1cf, #33452a);
   --accent: light-dark(#4d6b26, #b4d38a);
-  --accent-soft: light-dark(#e8f0da, #1f2a15);
+  --accent-soft: light-dark(#e8f0da, #26351a);
   --on-accent: light-dark(#ffffff, #16200b);
   --glow-1: light-dark(#dcebc4, #000000);
   --glow-2: light-dark(#f4eedb, #000000);
