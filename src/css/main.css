@@ -6,7 +6,8 @@
 /*
  * Design tokens
  * -------------
- * Dark mode is a dusky sunset: warm plum surfaces, coral/amber glows, matcha accent.
+ * Dark mode follows Apple's neutral system grays (black canvas, #1c1c1e and
+ * #2c2c2e elevated surfaces) with the matcha accent.
  * Colours are defined once as CSS variables and exposed to Tailwind as
  * semantic utilities (bg-surface, text-fg-muted, border-line, ...).
  * Components never reference raw palette colours, so light/dark mode is
@@ -18,21 +19,23 @@
  */
 :root {
   color-scheme: light dark;
-  --canvas: light-dark(#fafbf6, #1a1418);
-  --surface: light-dark(#ffffff, #241b20);
-  --surface-muted: light-dark(#f2f4ea, #2f2329);
-  --fg: light-dark(#14170f, #f7eee8);
-  --fg-muted: light-dark(#575e4c, #c9b6ad);
-  --line: light-dark(#dce1cf, #45343a);
-  --accent: light-dark(#4d6b26, #b8d68c);
-  --accent-soft: light-dark(#e8f0da, #27301c);
+  --canvas: light-dark(#fafbf6, #000000);
+  --surface: light-dark(#ffffff, #1c1c1e);
+  --surface-muted: light-dark(#f2f4ea, #2c2c2e);
+  --fg: light-dark(#14170f, #f5f5f7);
+  --fg-muted: light-dark(#575e4c, #a1a1a6);
+  --line: light-dark(#dce1cf, #38383a);
+  --accent: light-dark(#4d6b26, #b4d38a);
+  --accent-soft: light-dark(#e8f0da, #1f2a15);
   --on-accent: light-dark(#ffffff, #16200b);
-  --glow-1: light-dark(#dcebc4, #5a2a35);
-  --glow-2: light-dark(#f4eedb, #553522);
-  /* Hero photo frame: neon matcha in light mode, sunset peach in dark mode. */
-  --photo-frame: light-dark(#a3c26b, #ffd4b0);
-  --photo-glow: light-dark(rgb(163 194 107 / 0.8), rgb(255 196 150 / 0.8));
-  --photo-glow-strong: light-dark(rgb(163 194 107 / 0.95), rgb(255 196 150 / 0.95));
+  --glow-1: light-dark(#dcebc4, #1e2e14);
+  --glow-2: light-dark(#f4eedb, #161618);
+  /* Hero photo frame: neon matcha in light mode; in dark mode a crisp white edge with a soft matcha glow. */
+  --photo-frame: light-dark(#a3c26b, #ffffff);
+  --photo-glow: light-dark(rgb(163 194 107 / 0.8), rgb(180 211 138 / 0.4));
+  --photo-glow-strong: light-dark(rgb(163 194 107 / 0.95), rgb(180 211 138 / 0.6));
+  /* Hairline top highlight on dark cards (Apple-style elevated surfaces). */
+  --edge-highlight: light-dark(rgb(255 255 255 / 0), rgb(255 255 255 / 0.08));
   --wave-tile: 1440px;
 }
 
@@ -423,7 +426,7 @@
   /* Case study card: the title link stretches over the whole card, and the card
      grows slightly on hover or keyboard focus (no scaling under reduced motion). */
   .case-card {
-    @apply relative grid gap-8 rounded-3xl border border-line bg-surface/80 p-6 shadow-xl shadow-black/5 backdrop-blur hover:shadow-2xl hover:shadow-black/10 has-focus-visible:ring-2 has-focus-visible:ring-accent sm:p-8 lg:grid-cols-[1fr_1.5fr] lg:items-center lg:p-10;
+    @apply relative grid gap-8 rounded-3xl border border-line bg-surface/80 p-6 shadow-xl inset-shadow-[0_1px_0_var(--edge-highlight)] shadow-black/5 backdrop-blur hover:shadow-2xl hover:shadow-black/10 has-focus-visible:ring-2 has-focus-visible:ring-accent sm:p-8 lg:grid-cols-[1fr_1.5fr] lg:items-center lg:p-10;
 
     @media (prefers-reduced-motion: no-preference) {
       @apply transition duration-300 ease-out hover:scale-[1.03] has-focus-visible:scale-[1.03];
