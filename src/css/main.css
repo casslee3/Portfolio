@@ -31,8 +31,8 @@
   --on-accent: light-dark(#ffffff, #16200b);
   --glow-1: light-dark(#dcebc4, #000000);
   --glow-2: light-dark(#f4eedb, #000000);
-  /* Hero photo frame: neon matcha glow in light mode; a plain edge with no glow in dark mode. */
-  --photo-frame: light-dark(#a3c26b, #3a3a3c);
+  /* Hero photo frame: neon matcha glow in light mode; a plain silver edge with no glow in dark mode. */
+  --photo-frame: light-dark(#a3c26b, #c3c7cd);
   --photo-glow: light-dark(rgb(163 194 107 / 0.8), rgb(0 0 0 / 0));
   --photo-glow-strong: light-dark(rgb(163 194 107 / 0.95), rgb(0 0 0 / 0));
   /* Mixing bowl fill: a lighter matcha in dark mode (words stay 5:1+ on it). */
@@ -41,6 +41,19 @@
   --sticker-edge: light-dark(#ffffff, #1c1c1e);
   /* Hairline top highlight on dark cards (Apple-style elevated surfaces). */
   --edge-highlight: light-dark(rgb(255 255 255 / 0), rgb(255 255 255 / 0.08));
+  /* Brushed-silver accent: three stops blended into a metallic sheen for
+     hairlines, chip edges and frames. Darker in light mode so it still shows. */
+  --silver-1: light-dark(#c3c7cd, #d9dce0);
+  --silver-2: light-dark(#8c9198, #7d8289);
+  --silver-3: light-dark(#eceef1, #f6f7f8);
+  --silver-sheen: linear-gradient(
+    135deg,
+    var(--silver-1),
+    var(--silver-2) 35%,
+    var(--silver-3) 55%,
+    var(--silver-2) 80%,
+    var(--silver-1)
+  );
   --wave-tile: 1440px;
 }
 
@@ -91,7 +104,17 @@
 @layer components {
   /* Reusable patterns, defined once so index.html stays readable. */
   .eyebrow {
-    @apply rounded-full border border-line bg-surface px-3 py-1 text-xs font-semibold tracking-wide text-accent uppercase;
+    @apply rounded-full border border-transparent px-3 py-1 text-xs font-semibold tracking-wide text-accent uppercase;
+    /* Silver-sheen edge: the gradient shows only through the transparent border. */
+    background:
+      linear-gradient(var(--surface), var(--surface)) padding-box,
+      var(--silver-sheen) border-box;
+  }
+
+  /* Short brushed-silver rule under section titles. */
+  .silver-rule {
+    @apply h-px w-18;
+    background: var(--silver-sheen);
   }
 
   .nav-link {
@@ -465,7 +488,7 @@
 
   /* Project card imagery panel: a soft matcha-to-cream wash from the theme tokens. */
   .case-visual {
-    @apply grid aspect-[4/3] place-items-center overflow-hidden rounded-2xl border border-line bg-linear-to-br from-accent-soft via-surface-muted to-glow-2 p-8;
+    @apply grid aspect-[4/3] place-items-center overflow-hidden rounded-2xl border border-(--silver-1) bg-linear-to-br from-accent-soft via-surface-muted to-glow-2 p-8;
   }
 
   /* Case study pages: long-form reading styles. */
