@@ -1,6 +1,7 @@
 @import "@fontsource-variable/inter";
 @import "@fontsource-variable/playfair-display";
 @import "@fontsource/charis-sil/400.css";
+@import "@fontsource-variable/dancing-script";
 @import "tailwindcss";
 
 /*
@@ -54,6 +55,7 @@
 @theme inline {
   --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Playfair Display Variable", ui-serif, Georgia, "Times New Roman", serif;
+  --font-script: "Dancing Script Variable", cursive;
   --font-heading: "Charis SIL", ui-serif, Georgia, "Times New Roman", serif;
   --color-canvas: var(--canvas);
   --color-surface: var(--surface);
@@ -565,32 +567,6 @@
 
     @media (prefers-reduced-motion: no-preference) {
       @apply transition-transform duration-300 hover:-translate-y-1;
-    }
-  }
-
-  /* Blinking caret for the hero typewriter; hidden when motion is reduced. */
-  .caret::after {
-    content: "";
-    display: inline-block;
-    width: 3px;
-    height: 1em;
-    margin-inline-start: 4px;
-    /* Cancel the caret's own width so it never forces the text onto a new line. */
-    margin-inline-end: -7px;
-    vertical-align: -0.1em;
-    border-radius: 2px;
-    background: currentColor;
-  }
-
-  @media (prefers-reduced-motion: no-preference) {
-    .caret::after {
-      animation: caret-blink 1s steps(1) infinite;
-    }
-  }
-
-  @keyframes caret-blink {
-    50% {
-      opacity: 0;
     }
   }
 }
