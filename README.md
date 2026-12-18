@@ -76,6 +76,6 @@ Everything below is placeholder content. Replace it before publishing:
 - [x] Email, LinkedIn, Instagram and GitHub are set
 - [ ] `https://example.com` in the canonical URL, OG tags, JSON-LD, `robots.txt`, `sitemap.xml` and `llms.txt`
 - [ ] Add `public/og-image.png` (1200×630)
-- [ ] Make sure the resume Google Doc is shared as "Anyone with the link can view" (or swap the links for a self-hosted `public/resume.pdf`)
+- [x] Resume is self-hosted at `public/Cassandra-Lee-Resume.pdf` (replace that file to update it)
 - [ ] Create the case-study pages linked from the cards (`/case-studies/<slug>/`)
 - [ ] Replace the gradient mock visuals in each case-study card with real screenshots (`<img>` with alt text)

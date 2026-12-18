@@ -6,7 +6,7 @@
 
 - Email: cxlee@ucdavis.edu
 - LinkedIn: https://www.linkedin.com/in/cassandra-lee-2440b1339
-- Resume: https://docs.google.com/document/d/1T4PE2tBt2nNz2APOcO6crL6pXn2E2ITuuUuwPDT4FBA/view?usp=sharing
+- Resume (PDF): https://example.com/Cassandra-Lee-Resume.pdf
 
 ## Selected case studies
 
