@@ -12,6 +12,7 @@
 
 - [Today's Daily Prompt: giving BeReal users a reason to post](https://example.com/case-studies/bereal-daily-prompt/): BeReal PM externship, iOS concept. 89% of test users rated the concept clear; 78% would recommend BeReal because of it.
 - [UC Davis Mobile App Redesign](https://example.com/case-studies/uc-davis-mobile-redesign/): Davis Design Interactive Fellowship, team of 4. Designed the Community and Clubs & Organizations pages for a 2-star campus app.
+- [Sift](https://example.com/case-studies/sift/): allergy-aware dining app, team of 5, winner of Best Overall in the Design Interactive Fall 2026 cohort. Designed the button components and Sift Assistant, the AI chat.
 
 ## Media & brand work
 
