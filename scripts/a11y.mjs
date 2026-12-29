@@ -6,7 +6,13 @@ import { AxeBuilder } from "@axe-core/playwright";
 
 const PORT = 4173;
 const ORIGIN = `http://localhost:${PORT}`;
-const PAGES = ["/", "/media/", "/case-studies/bereal-daily-prompt/", "/case-studies/uc-davis-mobile-redesign/"];
+const PAGES = [
+  "/",
+  "/media/",
+  "/case-studies/bereal-daily-prompt/",
+  "/case-studies/uc-davis-mobile-redesign/",
+  "/case-studies/sift/",
+];
 const VIEWPORTS = { desktop: { width: 1280, height: 800 }, mobile: { width: 390, height: 844 } };
 const TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa", "best-practice"];
 

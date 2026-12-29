@@ -13,6 +13,7 @@ export default defineConfig({
         main: resolve(root, "index.html"),
         "bereal-daily-prompt": resolve(root, "case-studies/bereal-daily-prompt/index.html"),
         "uc-davis-mobile-redesign": resolve(root, "case-studies/uc-davis-mobile-redesign/index.html"),
+        sift: resolve(root, "case-studies/sift/index.html"),
         media: resolve(root, "media/index.html"),
       },
     },
