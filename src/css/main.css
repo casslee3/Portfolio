@@ -130,11 +130,12 @@
     }
   }
 
-  /* Slow, continuous spin for the flower icon. Off under reduced motion and
-     paused by the hero's pause button. */
+  /* The nav flower turns while the home link is hovered or focused, so nothing
+     moves on its own. Off under reduced motion. */
   @media (prefers-reduced-motion: no-preference) {
-    .flower-spin {
-      animation: flower-spin 12s linear infinite;
+    .logo-mark:hover .flower-spin,
+    .logo-mark:focus-visible .flower-spin {
+      animation: flower-spin 3s linear infinite;
     }
   }
 
@@ -358,10 +359,6 @@
     mask-image: url("../assets/waves-b.svg");
     animation-duration: 64s;
     animation-direction: reverse;
-  }
-
-  .flowers-paused .flower-spin {
-    animation-play-state: paused;
   }
 
   @media (prefers-reduced-motion: reduce) {

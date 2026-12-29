@@ -33,11 +33,8 @@ src/css/main.css        Tailwind entry, design tokens (light/dark via light-dark
 src/js/main.js          JS entry: wires up the modules below
 src/js/theme.js         Light/dark toggle (persists choice, follows OS by default)
 src/js/nav.js           Mobile menu disclosure (aria-expanded, Escape to close)
-src/js/typewriter.js    One-shot hero typing effect (skipped for reduced motion)
 src/js/mix-bowl.js      Hero "What's in the mix?" bowl: ingredients spill out on hover/focus/tap
 src/js/marquee.js       Looping marquees: About skills and the Extras! photo strip (pause button)
-src/js/flowers-toggle.js Pause/play for the falling and spinning flowers
-src/js/flower-rain.js   Faint falling-flower background on the home page
 src/js/motion.js        Shared prefers-reduced-motion check
 src/js/copy-email.js    Copy-email button with screen-reader announcement
 public/js/init.js       Tiny blocking script: applies saved theme before first paint
@@ -45,7 +42,7 @@ public/                 Static files copied as-is (favicon, robots.txt, sitemap,
 scripts/a11y.mjs        Automated accessibility audit (light/dark × desktop/mobile)
 ```
 
-Page sections, top to bottom (over a faint falling-flower background): floating nav → hero with focus areas → featured case studies → media (Cherie Charms.Co) → about → contact → footer.
+Page sections, top to bottom: floating nav → hero with focus areas → featured case studies → media (Cherie Charms.Co) → about → contact → footer.
 
 ### Theming
 
