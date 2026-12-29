@@ -130,12 +130,11 @@
     }
   }
 
-  /* The nav flower turns while the home link is hovered or focused, so nothing
-     moves on its own. Off under reduced motion. */
+  /* Slow, continuous spin for the nav and footer flower icons. Off under
+     reduced motion. */
   @media (prefers-reduced-motion: no-preference) {
-    .logo-mark:hover .flower-spin,
-    .logo-mark:focus-visible .flower-spin {
-      animation: flower-spin 3s linear infinite;
+    .flower-spin {
+      animation: flower-spin 12s linear infinite;
     }
   }
 
